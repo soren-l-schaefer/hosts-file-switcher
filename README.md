@@ -1,0 +1,1 @@
+Switches host profiles from environment variables and prints enabled and disabled counts. Pass -q for quiet output.
